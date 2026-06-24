@@ -18,6 +18,7 @@ import com.kollectivemobile.euki.ui.cycle.DaySummaryFragment;
 import com.kollectivemobile.euki.ui.cycle.days.DaysFragment;
 import com.kollectivemobile.euki.ui.cycle.settings.SettingsFragment;
 import com.kollectivemobile.euki.ui.dailylog.DailyLogFragment;
+import com.kollectivemobile.euki.ui.fhir.FhirSharingActivity;
 import com.kollectivemobile.euki.ui.main.MainActivity;
 import com.kollectivemobile.euki.ui.onboarding.OnboardingFakeCodeFragment;
 import com.kollectivemobile.euki.ui.onboarding.TermsAndCondsFragment;
@@ -71,6 +72,7 @@ public interface AppComponent {
     void inject(DailyLogFragment fragment);
     void inject(CalendarDayFragment fragment);
     void inject(PrivacyFragment fragment);
+    void inject(FhirSharingActivity activity);
     void inject(PrivacyPinSetupFragment fragment);
     void inject(BaseActivity activity);
     void inject(CheckPinFragment fragment);

@@ -139,4 +139,22 @@
   <string name="miso">Misoprostol</string>
   <string name="logged_data_message">To protect your privacy, Euki gives you the option of deleting the data that you log in the calendar. This will help make sure your sensitive information will not be used against you.</string>
   <string name="pin_text">You can set a PIN to keep Euki private, but please remember it. There\'s no way to recover your PIN.</string>
+
+  <!-- Period Tracking MVP FHIR sharing -->
+  <string name="share_health_data">Share health data with a clinician</string>
+  <string name="fhir_share_title">Share with a clinician</string>
+  <string name="fhir_share_message">Turn the cycle data you logged in Euki into a standard FHIR record and share it as an encrypted SMART Health Link. Only your bleeding, period days, symptoms, moods, and notes are included — contraception, sexual activity, test results, and appointments are never put in the link. The data is encrypted on this phone; the host only ever stores ciphertext, and the key stays inside the link.</string>
+  <string name="fhir_load_demo">Load Euki demo data</string>
+  <string name="fhir_create_link">Create SMART Health Link</string>
+  <string name="fhir_link_ready">Scan this QR with a phone camera, or copy and send the link. Anyone with the link can open the data.</string>
+  <string name="fhir_copy_link">Copy link</string>
+  <string name="fhir_share_link">Share…</string>
+  <string name="fhir_revoke">Stop sharing (take it down)</string>
+  <string name="fhir_copied">Link copied</string>
+  <string name="fhir_revoked">Sharing stopped. The link no longer resolves.</string>
+  <string name="fhir_building">Building encrypted SMART Health Link…</string>
+  <string name="fhir_no_data">No period-tracking data found yet. Log some days, or load the Euki demo data first.</string>
+  <string name="fhir_demo_confirm">Add a synthetic seven-cycle history to your calendar? You can view, edit, or delete these days like any other entry.</string>
+  <string name="fhir_demo_loaded">Demo data added to your calendar.</string>
+  <string name="fhir_error_title">Sharing failed</string>
 </resources>

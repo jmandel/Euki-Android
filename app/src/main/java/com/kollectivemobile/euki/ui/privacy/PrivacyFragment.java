@@ -21,6 +21,7 @@ import com.kollectivemobile.euki.manager.PrivacyContentManager;
 import com.kollectivemobile.euki.manager.PrivacyManager;
 import com.kollectivemobile.euki.ui.common.BaseFragment;
 import com.kollectivemobile.euki.ui.common.Dialogs;
+import com.kollectivemobile.euki.ui.fhir.FhirSharingActivity;
 import com.kollectivemobile.euki.utils.Constants;
 
 import javax.inject.Inject;
@@ -83,6 +84,7 @@ public class PrivacyFragment extends BaseFragment {
         isFirstTime = mPrivacyManager.getRecurringType() != null;
 
         binding.bDeletteAllData.setOnClickListener(v -> deleteAllData());
+        binding.bShareFhir.setOnClickListener(v -> shareFhirData());
         binding.bSetPin.setOnClickListener(v -> setPin());
         binding.bRemovePin.setOnClickListener(v -> removePin());
         binding.bPricavyFaqs.setOnClickListener(v -> showPrivacyFaqs());
@@ -99,6 +101,10 @@ public class PrivacyFragment extends BaseFragment {
                 mPrivacyManager.removeAllData();
             }
         }).show();
+    }
+
+    private void shareFhirData() {
+        startActivity(FhirSharingActivity.makeIntent(getActivity()));
     }
 
     private void setPin() {
